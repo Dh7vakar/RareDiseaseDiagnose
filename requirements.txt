@@ -1,0 +1,33 @@
+# RareDx V4 — Python dependencies
+# Install: pip install -r requirements.txt
+
+# ── Core web framework ─────────────────────────────────────
+streamlit>=1.35.0
+
+# ── ML & Data ──────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+shap>=0.44.0
+
+# ── NLP & Retrieval ────────────────────────────────────────
+sentence-transformers>=2.7.0
+rank-bm25>=0.2.2
+faiss-cpu>=1.7.4
+
+# ── Bioinformatics / Data Collection ──────────────────────
+biopython>=1.83
+requests>=2.31.0
+tqdm>=4.66.0
+
+# ── PDF Report Generation ──────────────────────────────────
+reportlab>=4.1.0
+
+# ── Plotting (used in Evaluation page) ────────────────────
+matplotlib>=3.7.0
+seaborn>=0.13.0
+
+# ── Torch (CPU) for sentence-transformers ─────────────────
+# Uncomment if auto-install fails:
+# torch>=2.0.0+cpu --index-url https://download.pytorch.org/whl/cpu
+# torchvision>=0.15.0+cpu --index-url https://download.pytorch.org/whl/cpu
